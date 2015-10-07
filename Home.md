@@ -1,1 +1,2 @@
-Welcome to the berryio-smartthings wiki!
+- [Installation Instructions](https://github.com/nicholaswilde/berryio-smartthings/wiki/Installation)
+- [Code Contribution](https://github.com/nicholaswilde/berryio-smartthings/wiki/Contribution)
