@@ -1,1 +1,3 @@
-Welcome to the berryio-smartthings wiki!
+##BerryIO Smartthings Installation Instructions
+
+The setup requires two things; the SmartThings Raspberry Pi Device Type, BerryIO SmartThings.
