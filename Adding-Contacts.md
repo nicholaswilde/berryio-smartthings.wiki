@@ -1,5 +1,5 @@
 ###Adding Contacts to the Device Type
-```bash
+```shell
 $ nano /usr/share/berryio/includes/views/api/pages/smartthings.php
 ```
 ```json
