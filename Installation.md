@@ -27,7 +27,7 @@ $ wget https://raw.githubusercontent.com/nicholaswilde/berryio-smartthings/maste
 ```
 $ chmod +x berryio_install.sh
 ```
- - Run in installation script
+ - Run the installation script
 ```
 $ sudo ./berryio_install.sh
 ```
