@@ -61,14 +61,18 @@ http://<rpi-ip>/gpio_status
 ```
 ![](https://raw.githubusercontent.com/nicholaswilde/berryio-smartthings/master/art/gpio.png)
 
+Click on `OUT` on `pin 17` to change the GPIO as an output.
+
 ![](https://raw.githubusercontent.com/nicholaswilde/berryio-smartthings/master/art/gpio-off.png)
 
-Test to make sure that the command works
+Test to make sure that the command works.
 ```
 http://<rpi-ip>/api_command/smartthings
 ```
 ```json
 { "1M_load":"0.54", "5M_load":"0.26", "15M_load":"0.1", "cpu_temp":"59.5", "cpu_speed":"1000104000", "cpu_volt":"1.3500", "cpu_perc":"0", "disk_usage":"40.59", "mem_avail":"404.67578125", "gpio_value_17":"not_exported" }
+
+Click on `ON` to turn on `pin 17`.
 ```
 ![](https://raw.githubusercontent.com/nicholaswilde/berryio-smartthings/master/art/gpio-on.png)
 
