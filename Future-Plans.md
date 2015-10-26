@@ -1,1 +1,0 @@
-* Add HTTP GET & POST commands to decrease the update interval.
